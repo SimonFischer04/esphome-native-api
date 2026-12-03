@@ -1,4 +1,13 @@
 # Esphome native api
+
+> **Temporary fork** of [@2colors/esphome-native-api](https://github.com/twocolors/esphome-native-api) with fixes that are not released upstream yet:
+> - map all `api.proto` message ids and skip unknown messages ([twocolors/esphome-native-api#50](https://github.com/twocolors/esphome-native-api/issues/50))
+>
+> Install it under the original name so no `require` has to change:
+> `npm i @2colors/esphome-native-api@npm:@simonfischer04/esphome-native-api`
+>
+> Switch back to the upstream package once these fixes are released there.
+
 This library implements client for [Esphome Native APi](https://esphome.io/components/api.html).
 
 #### This library rewrite for [node-red-contrib-esphome](https://flows.nodered.org/node/node-red-contrib-esphome), original library [esphome-native-api](https://github.com/Nafaya/esphome-native-api) by @Nafaya

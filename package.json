@@ -1,15 +1,18 @@
 {
-  "name": "@2colors/esphome-native-api",
-  "version": "1.3.7",
+  "name": "@simonfischer04/esphome-native-api",
+  "version": "1.3.8",
   "license": "MIT",
-  "description": "esphome native api client",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "esphome native api client (temporary fork of @2colors/esphome-native-api)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Test passed\""
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/twocolors/esphome-native-api.git"
+    "url": "git+https://github.com/SimonFischer04/esphome-native-api.git"
   },
   "keywords": [
     "esphome",
@@ -18,9 +21,9 @@
   ],
   "author": "D",
   "bugs": {
-    "url": "https://github.com/twocolors/esphome-native-api.git"
+    "url": "https://github.com/SimonFischer04/esphome-native-api/issues"
   },
-  "homepage": "https://github.com/twocolors/esphome-native-api#readme",
+  "homepage": "https://github.com/SimonFischer04/esphome-native-api/tree/fork#readme",
   "dependencies": {
     "@richardhopton/noise-c.wasm": "^0.5.0",
     "google-protobuf": "^4.0.0",
