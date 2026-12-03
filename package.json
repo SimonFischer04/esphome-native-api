@@ -7,6 +7,12 @@
   },
   "description": "esphome native api client (temporary fork of @2colors/esphome-native-api)",
   "main": "index.js",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "scripts/"
+  ],
   "scripts": {
     "test": "echo \"Test passed\""
   },
